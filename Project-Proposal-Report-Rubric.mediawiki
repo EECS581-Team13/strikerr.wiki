@@ -1,0 +1,14 @@
+Due: Monday, October 22, 2018, 8:00 AM (submit to BlackBoard, under Assignments)
+<br>Grade = 10%
+* Microsoft Word
+* Same information as Initial Project Description with updates to reflect current plans
+* Plus Gantt Charts
+* Plus Preliminary Project Design
+** How the software works
+** Design constraints
+** 1,000-1,500 words
+** 3-5 graphs, charts, or illustrations
+* Plus Ethical and Intellectual Property Issues
+** 100-500 words per issue
+** Both issues must be addressed for full credit
+* Change log explaining what parts of the Initial Project Description were changed and why (1-2 sentences per change)
