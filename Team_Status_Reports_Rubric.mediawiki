@@ -1,0 +1,11 @@
+Due weekly: Friday, 11:59 PM starting September 21
+
+* Submit to BlackBoard, under Assignments
+* Title: Team No.
+* Format (4 columns)
+** Date: Friday of each week in semester
+** Milestone:
+** Measurable, e.g., Use diagrams completed
+*** Excludes class deliverables, e. g., initial project description, project proposal report, and video
+*** Status: Completed, In-Progress, or Planned
+** Changed: Mark milestone with “*”, if milestone or status has changed since last report
