@@ -1,0 +1,28 @@
+Due: Monday, October 1, 2018, 8:00 AM (submit to BlackBoard, under Assignments)
+<br>Grade = 5%
+
+* File Type: Microsoft Word
+* Team No.
+* Team Members
+* Project Name (1-3 words)
+** For example: EduCare, STV Robotics, BadgerBuddy
+** Project identifier for all project documents, Capstone website, Niehaus Ballot, and presentation announcements to outside faculty and companies.
+* Project Synopsis (1-25 words)
+** For example: Predictive behavioral modeling web application that predicts a Twitter user’s likelihood of discriminatory behavior online, to be used in the hiring process.
+** For all project documents, Niehaus Ballot, and presentation announcements to outside faculty and companies.
+* Project Description (150-250 words)
+** Why is the project being undertaken?
+** Describe an opportunity or problem that the project is to address.
+** What will be the end result of the project?
+* Project Milestones
+** 3-5 specific and measurable objectives per semester for first & second semester
+** Estimated completion date for each milestone
+** Both implementation and documentation milestones
+* Project Budget
+** Hardware, software, and/or computing resources
+** Estimated cost
+** Vendor
+** Special training (e.g., VR)
+** When they will be required
+* Work Plan
+** Who will do what
