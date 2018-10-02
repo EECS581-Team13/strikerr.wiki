@@ -1,0 +1,10 @@
+Due: TBD (present October 26 - November 9)
+
+* Three per class (required attendance)
+* 10 minute video + 5 minute Q & A
+* Project Description
+** Why is the project being undertaken?
+** Describe an opportunity or problem that the project is to address.
+** What will be the end result of the project?
+* Preliminary Project Design
+** How the software works
